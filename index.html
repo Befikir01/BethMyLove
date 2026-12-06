@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>for you ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https2://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. OPENING -->
+    <section id="intro">
+      <p id="typed" aria-live="polite"></p>
+      <button id="openBtn" class="btn" hidden>open it, wifey ♡</button>
+    </section>
+
+    <!-- Everything below stays hidden until she presses the button -->
+    <main id="content" hidden>
+      <!-- 2. LOVE LETTER — edit the text between the <p> tags freely -->
+      <section id="letter">
+        <article class="paper">
+          <h2>To the girl I want to spend my life with,</h2>
+          <p>
+            I don't even know if I'll ever find the perfect words to explain how
+            much you mean to me but I wanna try. I wish the distance wasn't
+            between us. I wish I could wake up next to you, kiss your forehead,
+            hold you whenever I wanted, and remind you every single day how much
+            I love you until that day comes, I hope you never doubt how much you
+            mean to me. I don't just dream about loving you today. I dream about
+            a whole life with you. I wanna marry you, build a home with you,
+            raise beautiful children together and grow old beside you. I wanna
+            cook for you, wash your hair, take care of your feet, kiss you every
+            day, read books to you, hold your hand while we walk and do all
+            those little things that might seem ordinary but would mean
+            everything to me because I'm doing them with you. I wanna be there
+            when you're tired, when you're sick, when life gets difficult and
+            when everything feels like too much. I wanna be the man you can lean
+            on without hesitation. I wanna walk beside you through your
+            pregnancy, hold your hand, take care of you and watch you become the
+            mother of our children. I wanna give you a life where you feel
+            loved, appreciated, protected, and never alone. I don't expect life
+            to be perfect and I know we won't always have perfect days but i nt
+            us to keep choosing each other, being honest with each other, and
+            building something we're both proud of. I wanna be the man you once
+            dreamed of having not just trough my words but through everything I
+            do. And if I get to live a thousand ordinary days with you, I'd
+            still consider myself the luckiest man alive.
+          </p>
+          <p>
+            I love you and I hope one day I won't have to write about all these
+            things because I'll be living them with you.
+          </p>
+          <p class="sign">always yours<br />Befikir ♡</p>
+        </article>
+        <p class="hint">psst, keep scrolling ↓</p>
+      </section>
+
+      <!-- 3. MEMORIES — photos are listed in script.js (the "photos" array) -->
+      <section id="memories">
+        <h2>My Favorite Pictures of My Wife</h2>
+        <p class="sub">tap one to see it bigger</p>
+        <div id="gallery"></div>
+      </section>
+
+      <!-- 4. VIDEO — put your file in media/ and change the src below -->
+      <section id="video">
+        <h2>i want us to be like this</h2>
+        <button id="envelope" class="envelope" aria-label="open the surprise">
+          <span class="flap"></span><span class="heart">♡</span>
+          <small>wait... press this</small>
+        </button>
+        <div id="videoBox" hidden>
+          <!-- Optional: add poster="photos/video-cover.jpg" -->
+          <video
+            src="src/Videos/Video2.mp4"
+            controls
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+      </section>
+
+      <!-- 5. OUR SONG — put your mp3 in media/ and edit the title/artist -->
+      <section id="song">
+        <h2>our song</h2>
+        <button id="vinyl" class="vinyl" aria-label="play or pause the song">
+          <span></span>
+        </button>
+        <p class="title">YELLOW<em>Cold Play</em></p>
+        <div class="bars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <p class="sub" id="songHint">tap the record</p>
+        <audio
+          id="audio"
+          src="src/Music/OurSong.mp3"
+          preload="none"
+          loop
+        ></audio>
+      </section>
+
+      <!-- 6. REASONS — the list lives in script.js (the "reasons" array) -->
+      <section id="reasons">
+        <h2>little reasons i love you</h2>
+        <p class="sub">
+          <span id="found">0</span> of <span id="total">0</span> found
+        </p>
+        <div id="notes"></div>
+      </section>
+
+      <!-- 7. FINALE -->
+      <section id="finale">
+        <p id="locked" class="sub">
+          open every note to unlock the last thing ♡
+        </p>
+        <button id="moreBtn" class="btn" hidden>
+          there's one more thing...
+        </button>
+        <div id="question" hidden>
+          <h2>
+            I wanted to ask you to be my girlfriend, but you know... things
+            didn't exactly go the way I imagined But there's still something I
+            wanna ask you If things go well between us if life gives us the
+            chance to build something beautiful together, would you marry me?
+            Would you be my wife? Would you stay by my side through everything
+            for the rest of our lives? Would you let me hold your hand when
+            we're old when we've lived through everything life has to offer?
+            Would you want to raise beautiful and great kids with me, build a
+            home with me, and grow old together? Would you choose only me, over
+            and over again, for the rest of your life? Would you let me be the
+            person you come home to, the person you share your happiest moments
+            and hardest days with?
+          </h2>
+          <div class="answers">
+            <button id="yes" class="btn">yes ♡</button>
+            <button id="no" class="btn ghost">no</button>
+          </div>
+        </div>
+        <div id="final" hidden>
+          <p class="big">
+            And my answer is yes a thousand times yes I'd marry you, make you my
+            wife, raise beautiful kids with you, build a home together and grow
+            old holding your hand. But I want that future with the version of us
+            that we both deserve eachother, stays loyal, tells me the truth, and
+            never makes me question your love again. I know we're not perfect,
+            and I don't expect you to be, but I need honesty, faithfulness, and
+            a love I can feel safe in. If you can give me that, then there's no
+            one else I'd rather spend my forever with 🤍
+          </p>
+          <p>I always love you 💖</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Photo viewer -->
+    <div id="lightbox" hidden>
+      <button class="close" aria-label="close">×</button>
+      <button class="nav prev" aria-label="previous">‹</button>
+      <figure>
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="nav next" aria-label="next">›</button>
+    </div>
+
+    <div id="hearts" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
